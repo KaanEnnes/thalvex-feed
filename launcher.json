@@ -1,7 +1,7 @@
 {
-  "revision": 2,
+  "revision": 3,
   "launcher": {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
     "setup": "Thalvex-Launcher-Setup.exe"
   },
@@ -62,6 +62,15 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher-012",
+      "date": "2026-12-27",
+      "title": { "tr": "Thalvex hesapları açıldı", "en": "Thalvex accounts are open" },
+      "text": {
+        "tr": "Sağ üstteki Giriş yap ile Google hesabınla ya da e-postanla girebilirsin. Hesap isteğe bağlı; oyunlar hesapsız da kurulur ve oynanır. Launcher 0.1.2 gerekir.",
+        "en": "Use Sign in at the top right, with your Google account or your e-mail. Accounts are optional: the games install and run without one. Needs launcher 0.1.2."
+      }
+    },
     {
       "id": "sp-012",
       "date": "2026-12-27",
