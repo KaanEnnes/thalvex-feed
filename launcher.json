@@ -1,7 +1,7 @@
 {
-  "revision": 3,
+  "revision": 4,
   "launcher": {
-    "version": "0.1.2",
+    "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
     "setup": "Thalvex-Launcher-Setup.exe"
   },
@@ -17,6 +17,7 @@
       },
       "picture": "silent-genis.jpg",
       "page": "https://kaanennes.itch.io/silent-project",
+      "edit": 5780054,
       "setup": "SILENT-PROJECT-Setup.exe",
       "appId": "{8B1D6C1E-6C0B-4E0B-9D3C-51E27F0A5E17}",
       "exe": "SilentProject.exe",
@@ -62,6 +63,15 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher-013",
+      "date": "2026-12-27",
+      "title": { "tr": "Launcher 0.1.3", "en": "Launcher 0.1.3" },
+      "text": {
+        "tr": "Önemli duyurular artık pencerenin üstünde, bakıma alınan oyun da kartında görünüyor. Eklenen yönetim sayfasını yalnız ekibimiz görür.",
+        "en": "Important notices now stand at the top of the window, and a game under maintenance says so on its card. A new control page is visible to our team only."
+      }
+    },
     {
       "id": "launcher-012",
       "date": "2026-12-27",
