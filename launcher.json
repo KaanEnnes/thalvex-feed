@@ -1,7 +1,7 @@
 {
-  "revision": 1,
+  "revision": 2,
   "launcher": {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
     "setup": "Thalvex-Launcher-Setup.exe"
   },
