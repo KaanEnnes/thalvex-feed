@@ -1,0 +1,86 @@
+{
+  "revision": 1,
+  "launcher": {
+    "version": "0.1.0",
+    "page": "https://kaanennes.itch.io/thalvex-launcher",
+    "setup": "Thalvex-Launcher-Setup.exe"
+  },
+  "games": [
+    {
+      "id": "silent-project",
+      "kind": "itch",
+      "name": "SILENT PROJECT",
+      "label": { "tr": "Açık Beta", "en": "Open Beta" },
+      "text": {
+        "tr": "Kapatılmış bir hastane, dört kat, tek gece. Koridorlardaki şeyin gözleri yok: dinliyor. Tek başına ya da on kişiye kadar birlikte.",
+        "en": "A closed hospital, four floors, one night. The thing in the corridors has no eyes: it listens. Alone, or together with up to ten players."
+      },
+      "picture": "silent-genis.jpg",
+      "page": "https://kaanennes.itch.io/silent-project",
+      "setup": "SILENT-PROJECT-Setup.exe",
+      "appId": "{8B1D6C1E-6C0B-4E0B-9D3C-51E27F0A5E17}",
+      "exe": "SilentProject.exe",
+      "folder": "SILENT PROJECT"
+    },
+    {
+      "id": "silent-project-roblox",
+      "kind": "roblox",
+      "name": "Silent Project",
+      "label": { "tr": "Roblox · Beta", "en": "Roblox · Beta" },
+      "text": {
+        "tr": "Terk edilmiş hastaneye arkadaşlarınla gir ve kaydet. Onu gözünle göremezsin, kameran görür. 1-4 kişi.",
+        "en": "Enter the abandoned hospital with friends and film it. Your eyes cannot see it, your camera can. 1-4 players."
+      },
+      "picture": "silent-roblox.jpg",
+      "place": 117221451973334,
+      "universe": 10779176237
+    },
+    {
+      "id": "build-the-pyramid",
+      "kind": "roblox",
+      "name": "Build the Pyramid!",
+      "label": { "tr": "Roblox", "en": "Roblox" },
+      "text": {
+        "tr": "Nil kıyısında kil çıkar, tuğla dök, taş taşı ve dev piramidi arkadaşlarınla kat kat yükselt.",
+        "en": "Dig clay by the Nile, mold bricks, carry stones and raise a giant pyramid layer by layer with friends."
+      },
+      "picture": "piramit.jpg",
+      "place": 87081321380333,
+      "universe": 10778429655
+    },
+    {
+      "id": "velocity-city",
+      "kind": "roblox",
+      "name": "Velocity City",
+      "label": { "tr": "Roblox", "en": "Roblox" },
+      "text": {
+        "tr": "Büyük bir şehirde sür, driftle ve yarış. 15 araba, nitro, üç farklı yarış ve gösteri alanı.",
+        "en": "Drive, drift and race through a big city. 15 cars, nitro, three kinds of races and a stunt park."
+      },
+      "place": 80045909200037,
+      "universe": 10776476530
+    }
+  ],
+  "news": [
+    {
+      "id": "sp-012",
+      "date": "2026-12-27",
+      "game": "silent-project",
+      "title": { "tr": "0.1.2 yayında", "en": "0.1.2 is out" },
+      "text": {
+        "tr": "Görünmeyen cihazlar ve zemin katta takılan hikâye düzeldi; takılmış kayıtlar kendiliğinden devam eder. Telsiz çalışıyor, görev kutusu artık adım adım, çekmeceler açılıyor. Aynı odadaki herkesin aynı sürümü kullanması gerekir.",
+        "en": "Devices that could not be seen and the story that stopped on the ground floor are fixed; stuck saves go on by themselves. The radio works, the task box goes step by step, drawers open. Everybody in a room needs the same version."
+      },
+      "link": "https://kaanennes.itch.io/silent-project"
+    },
+    {
+      "id": "launcher-010",
+      "date": "2026-12-27",
+      "title": { "tr": "Thalvex Launcher", "en": "Thalvex Launcher" },
+      "text": {
+        "tr": "Oyunlarımız tek yerde: kur, güncelle, oyna. Haberler de burada.",
+        "en": "Our games in one place: install, update, play. News included."
+      }
+    }
+  ]
+}
