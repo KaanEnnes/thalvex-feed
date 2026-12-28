@@ -1,5 +1,5 @@
 {
-  "revision": 9,
+  "revision": 10,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,19 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher-015",
+      "date": "2026-12-28",
+      "title": {
+        "tr": "Launcher 0.1.5",
+        "en": "Launcher 0.1.5"
+      },
+      "text": {
+        "tr": "Listeye yeni bir oyun geldi: RNG: Slayer. Şansını dene, nadir kılıçlar topla, Kemik Kral'ı yen. YouTube, Instagram ve TikTok hesaplarımız da artık pencerenin sol altında.",
+        "en": "A new game is on the list: RNG: Slayer. Try your luck, collect rare swords and beat the Bone King. Our YouTube, Instagram and TikTok accounts are now at the bottom left of the window."
+      },
+      "link": "https://kaanai.site/thalvex-launcher/"
+    },
     {
       "id": "sp-015",
       "date": "2026-12-28",
