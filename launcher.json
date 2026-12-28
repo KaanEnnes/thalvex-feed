@@ -1,5 +1,5 @@
 {
-  "revision": 4,
+  "revision": 6,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -63,6 +63,27 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher-014",
+      "date": "2026-12-28",
+      "title": { "tr": "Launcher 0.1.4", "en": "Launcher 0.1.4" },
+      "text": {
+        "tr": "Oyun ve launcher güncellemeleri artık kendi sitemizden geliyor. Siteye ulaşılamazsa launcher yedek adreslere kendiliğinden bakar. Her dosya, kurulmadan önce eskisi gibi denetlenir. Daha eski bir launcher kullanıyorsan bu sürümü bir kez sitemizden indirip kur.",
+        "en": "Updates for the game and the launcher now come from our own site. If the site cannot be reached, the launcher looks at the other addresses by itself. As before, every file is checked before it is installed. If you have an older launcher, download this version once from our site and install it."
+      },
+      "link": "https://kaanai.site/thalvex-launcher/"
+    },
+    {
+      "id": "sp-013",
+      "date": "2026-12-27",
+      "game": "silent-project",
+      "title": { "tr": "0.1.3 yayında", "en": "0.1.3 is out" },
+      "text": {
+        "tr": "Ekibimiz artık oda içinde yardım edebiliyor: takılanı kurtarır, arkadaşları bir araya getirir, geceyi bozanı odadan çıkarır. Adlarının önünde ADMİN, YÖNETİCİ ya da KURUCU yazar. Önemli duyurular ana menüde de görünür. Aynı odada oynamak için herkeste 0.1.3 olmalı.",
+        "en": "Our team can help inside a room now: free somebody who is stuck, bring friends together, or remove somebody who spoils the night. Their names carry ADMIN, MANAGER or OWNER. Important notices also show in the main menu. Everybody in a room needs 0.1.3."
+      },
+      "link": "https://kaanai.site/silent-project/"
+    },
     {
       "id": "launcher-013",
       "date": "2026-12-27",
