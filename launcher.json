@@ -1,5 +1,5 @@
 {
-  "revision": 10,
+  "revision": 11,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -92,6 +92,33 @@
   ],
   "news": [
     {
+      "id": "sp-016",
+      "date": "2026-12-29",
+      "game": "silent-project",
+      "title": {
+        "tr": "0.1.6 yayında",
+        "en": "0.1.6 is out"
+      },
+      "text": {
+        "tr": "Yüksek grafikte belleği dolduran hata düzeldi ve grafik ayarları artık oyunu dondurmuyor. Yaratık kendi çarptığı sandalyenin sesine koşmuyor. Oynamak için ücretsiz Thalvex hesabı gerekiyor. Aynı odada oynamak için herkeste 0.1.6 olmalı.",
+        "en": "Fixed: high graphics could fill up the memory, and changing the settings froze the game. The creature no longer runs after the chair it bumped into itself. You need a free Thalvex account to play. Everybody in a room needs 0.1.6."
+      },
+      "link": "https://kaanai.site/silent-project/"
+    },
+    {
+      "id": "launcher-016",
+      "date": "2026-12-29",
+      "title": {
+        "tr": "Launcher 0.1.6",
+        "en": "Launcher 0.1.6"
+      },
+      "text": {
+        "tr": "SILENT PROJECT'i oynamak için ücretsiz Thalvex hesabı gerekiyor: Launcher'da bir kez giriş yap, oyun seni tanır. Yarım kalan indirmeler güvenle sürüyor, yer azsa indirmeden önce söylüyor, küçük ekranlara sığıyor. Ayarlara \"Sorun bildir\" düğmesi geldi.",
+        "en": "You need a free Thalvex account to play SILENT PROJECT: sign in once in the launcher and the game knows you. Interrupted downloads resume safely, the launcher warns you when disk space is short, and the window fits small screens. The settings now have a \"Report a problem\" button."
+      },
+      "link": "https://kaanai.site/thalvex-launcher/"
+    },
+    {
       "id": "launcher-015",
       "date": "2026-12-28",
       "title": {
@@ -179,8 +206,8 @@
         "en": "Thalvex accounts are open"
       },
       "text": {
-        "tr": "Sağ üstteki Giriş yap ile Google hesabınla ya da e-postanla girebilirsin. Hesap isteğe bağlı; oyunlar hesapsız da kurulur ve oynanır. Launcher 0.1.2 gerekir.",
-        "en": "Use Sign in at the top right, with your Google account or your e-mail. Accounts are optional: the games install and run without one. Needs launcher 0.1.2."
+        "tr": "Sağ üstteki Giriş yap ile Google hesabınla ya da e-postanla girebilirsin. Launcher 0.1.2 gerekir.",
+        "en": "Use Sign in at the top right, with your Google account or your e-mail. Needs launcher 0.1.2."
       }
     },
     {
