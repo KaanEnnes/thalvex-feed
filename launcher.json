@@ -1,5 +1,5 @@
 {
-  "revision": 12,
+  "revision": 13,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,33 @@
     }
   ],
   "news": [
+    {
+      "id": "sp-017",
+      "date": "2026-12-29",
+      "game": "silent-project",
+      "title": {
+        "tr": "0.1.7: Kör Yaratık sen ol",
+        "en": "0.1.7: be the blind creature"
+      },
+      "text": {
+        "tr": "Yeni mod: odada biriniz kör yaratık olur, diğerleri tek katta bulmacaları çözüp kaçar. Yaratık karanlık görür; bağırınca çevrenin hatları belirir, ses gelen yer kırmızı parlar. Ayrıca: herkese açık odalar, günün gecesi, üç zorluk, 21 başarım, açılan fener ve giysi renkleri, mikrofonu olmayanlar için hızlı sözler, oyun kolu tuşları ve titreşim, İspanyolca, Portekizce, Almanca ve Fransızca yazılar, bir sürü hata düzeltmesi. VR desteği deneme aşamasında. Birlikte oynamak için herkesin 0.1.7'ye geçmesi gerekiyor.",
+        "en": "New mode: one of you is the blind creature, the others solve one floor and escape. The creature sees only darkness; its roar draws the outlines around it, and every sound it hears glows red. Also new: open rooms, the night of the day, three difficulties, 21 achievements, torch and jacket colours to unlock, quick words for players without a microphone, gamepad buttons and vibration, texts in Spanish, Portuguese, German and French, and many bug fixes. VR support is experimental. To play together, everybody needs 0.1.7."
+      },
+      "link": "https://kaanai.site/silent-project/"
+    },
+    {
+      "id": "launcher-017",
+      "date": "2026-12-29",
+      "title": {
+        "tr": "Launcher 0.1.7",
+        "en": "Launcher 0.1.7"
+      },
+      "text": {
+        "tr": "Yarım kalan ve bozulan indirmeler, kilitli dosyalar, giriş süresi, hesap silme ve küçük ekranlar için 16 düzeltme.",
+        "en": "16 corrections: interrupted and damaged downloads, locked files, sign-in time, account deletion and small screens."
+      },
+      "link": "https://kaanai.site/thalvex-launcher/"
+    },
     {
       "id": "sp-android",
       "date": "2026-12-29",
