@@ -1,5 +1,5 @@
 {
-  "revision": 15,
+  "revision": 16,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,19 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher-0110",
+      "date": "2026-12-30",
+      "title": {
+        "tr": "Launcher 0.1.10",
+        "en": "Launcher 0.1.10"
+      },
+      "text": {
+        "tr": "Launcher açıkken bir güncelleme çıkarsa artık Windows bildirimi gelir, pencere küçültülmüşken ya da sen oynarken de. Bildirime tıklayınca Launcher açılır.",
+        "en": "When an update comes out while the launcher is open, Windows now shows a notification, also while the window is minimised or you are playing. Click it and the launcher opens."
+      },
+      "link": "https://kaanai.site/thalvex-launcher/"
+    },
     {
       "id": "sp-019",
       "date": "2026-12-30",
