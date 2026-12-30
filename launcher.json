@@ -1,5 +1,5 @@
 {
-  "revision": 17,
+  "revision": 18,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,19 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher-0112",
+      "date": "2026-12-30",
+      "title": {
+        "tr": "Launcher 0.1.12",
+        "en": "Launcher 0.1.12"
+      },
+      "text": {
+        "tr": "Ekip sayfasında küçük iyileştirmeler. Oyunların ve hesabın olduğu gibi kalır.",
+        "en": "Small improvements to the team's page. Your games and your account stay as they are."
+      },
+      "link": "https://kaanai.site/thalvex-launcher/"
+    },
     {
       "id": "launcher-0111",
       "date": "2026-12-30",
