@@ -1,5 +1,5 @@
 {
-  "revision": 13,
+  "revision": 15,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,33 @@
     }
   ],
   "news": [
+    {
+      "id": "sp-019",
+      "date": "2026-12-30",
+      "game": "silent-project",
+      "title": {
+        "tr": "0.1.9: Yeni korku güncellemesi",
+        "en": "0.1.9: the new horror update"
+      },
+      "text": {
+        "tr": "Hastane artık eskisi gibi sessiz değil. Neyin değiştiğini söylemiyoruz, içeride kendin göreceksin. Artık hesap açmadan misafir olarak da oynayabilirsin. Küçük eşyaların arkasında kaybolan masalar, itilince yok olan eşyalar ve boş giden asansör düzeldi. 0.1.7 ve 0.1.8 ile birlikte oynanır.",
+        "en": "The hospital is not as quiet as it used to be. We won't say what has changed: you will find out inside. You can now play as a guest, without an account. Fixed: tables that vanished behind small things, furniture that disappeared after a push, and a lift that left without anybody in it. Plays together with 0.1.7 and 0.1.8."
+      },
+      "link": "https://kaanai.site/silent-project/"
+    },
+    {
+      "id": "launcher-019",
+      "date": "2026-12-30",
+      "title": {
+        "tr": "Launcher 0.1.9",
+        "en": "Launcher 0.1.9"
+      },
+      "text": {
+        "tr": "SILENT PROJECT'i Launcher'dan da misafir olarak açabilirsin. Kurulum sırasında gerçek ilerleme çubuğu var. Hesabını silersen oyun süren de silinir.",
+        "en": "You can start SILENT PROJECT as a guest from the launcher, too. Installing shows a real progress bar. If you delete your account, your play time is deleted with it."
+      },
+      "link": "https://kaanai.site/thalvex-launcher/"
+    },
     {
       "id": "sp-017",
       "date": "2026-12-29",
