@@ -1,5 +1,5 @@
 {
-  "revision": 18,
+  "revision": 19,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,19 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher-0113",
+      "date": "2026-12-30",
+      "title": {
+        "tr": "Launcher 0.1.13",
+        "en": "Launcher 0.1.13"
+      },
+      "text": {
+        "tr": "Ekip sayfası okul ve iş yeri ağlarında da çalışır. Oyunların ve hesabın olduğu gibi kalır.",
+        "en": "The team's page also works on school and office networks. Your games and your account stay as they are."
+      },
+      "link": "https://kaanai.site/thalvex-launcher/"
+    },
     {
       "id": "launcher-0112",
       "date": "2026-12-30",
