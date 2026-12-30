@@ -1,5 +1,5 @@
 {
-  "revision": 16,
+  "revision": 17,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,19 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher-0111",
+      "date": "2026-12-30",
+      "title": {
+        "tr": "Launcher 0.1.11",
+        "en": "Launcher 0.1.11"
+      },
+      "text": {
+        "tr": "Haberler ve launcher güncellemeleri artık önce kendi sitemizden geliyor. Siteye ulaşılamazsa yedek adresler kullanılır.",
+        "en": "News and launcher updates now come from our own site first. If it cannot be reached, the other addresses are used."
+      },
+      "link": "https://kaanai.site/thalvex-launcher/"
+    },
     {
       "id": "launcher-0110",
       "date": "2026-12-30",
