@@ -1,5 +1,5 @@
 {
-  "revision": 19,
+  "revision": 20,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,19 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher-0114",
+      "date": "2026-12-30",
+      "title": {
+        "tr": "Launcher 0.1.14",
+        "en": "Launcher 0.1.14"
+      },
+      "text": {
+        "tr": "E-postayla açılan hesaplar artık doğrulama bağlantısıyla açılır. Eski hesabın doğrulanmadıysa Launcher bunu bir kez ister. Uygunsuz adlar kabul edilmez. Google hesabıyla girenlerde ve misafirlerde bir şey değişmez.",
+        "en": "Accounts made with an e-mail address now need the confirmation link. If your older account was never confirmed, the launcher asks for it once. Rude names are refused. Nothing changes for Google accounts and guests."
+      },
+      "link": "https://kaanai.site/thalvex-launcher/"
+    },
     {
       "id": "launcher-0113",
       "date": "2026-12-30",
