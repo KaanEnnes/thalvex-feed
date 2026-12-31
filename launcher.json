@@ -1,5 +1,5 @@
 {
-  "revision": 26,
+  "revision": 27,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,20 @@
     }
   ],
   "news": [
+    {
+      "id": "sp-0115",
+      "date": "2027-01-01",
+      "game": "silent-project",
+      "title": {
+        "tr": "0.1.15: Sessiz olan kurtulur",
+        "en": "0.1.15: stay quiet, stay alive"
+      },
+      "text": {
+        "tr": "Kör yaratık yürürken arkasından eğilerek gelen birini artık duymaz; durup dinlediğinde duyar. Kolay ve Orta’da yürüyüşünü daha zor fark eder, sesin geldiği yere varınca vurmadan önce durup dinler. Ana holde yukarı çıkmayı seçince pencerelerin kepenkleri iner. Telsizde arkadaşların sesleri baştan itibaren karışık gelir.",
+        "en": "While the blind creature walks it no longer hears somebody crouching behind it; when it stops to listen, it does. On Easy and Normal it notices your walking less easily, and where a sound came from it stops and listens before it strikes. In the main hall the window shutters fall once you choose the way up. The friends on the radio now take turns from the start."
+      },
+      "link": "https://kaanai.site/silent-project/"
+    },
     {
       "id": "sp-0114",
       "date": "2026-12-31",
