@@ -1,5 +1,5 @@
 {
-  "revision": 23,
+  "revision": 24,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,20 @@
     }
   ],
   "news": [
+    {
+      "id": "sp-0113",
+      "date": "2026-12-31",
+      "game": "silent-project",
+      "title": {
+        "tr": "0.1.13: Bağır ve gör",
+        "en": "0.1.13: shout to see"
+      },
+      "text": {
+        "tr": "Kör Yaratık modunda yaratıkken mikrofona bağırarak etrafı görebilirsin: ne kadar yüksek bağırırsan o kadar uzağı. Gerçek bir bağırışı arkadaşların da kükreme olarak duyar. Sesin kimseye gitmez, tuş da çalışmaya devam eder; kulaklık takman iyi olur. VR’da elin duvara değince kollar titrer, bulmacalarda elinle gösterirsin ve bulmacadan çıkma ile kurtulma tuşları çalışır. Zorluğun açıklaması artık odada da yazar. 0.1.10, 0.1.11 ve 0.1.12 kullanan arkadaşlarınla oynamaya devam edebilirsin.",
+        "en": "As the creature in the Blind Creature mode you can now shout into the microphone to see: the louder, the farther. Your friends hear a real shout as the roar. Your voice is not sent to anybody, and the key still works; headphones are a good idea. In VR the controllers vibrate when a hand touches a wall, you point with your hand in puzzles, and the buttons for leaving a puzzle and breaking free work. The room now explains the chosen level, too. You can still play with friends who have 0.1.10, 0.1.11 or 0.1.12."
+      },
+      "link": "https://kaanai.site/silent-project/"
+    },
     {
       "id": "sp-0112",
       "date": "2026-12-30",
