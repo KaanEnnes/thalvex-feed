@@ -1,5 +1,5 @@
 {
-  "revision": 27,
+  "revision": 28,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,20 @@
     }
   ],
   "news": [
+    {
+      "id": "sp-0116",
+      "date": "2027-01-01",
+      "game": "silent-project",
+      "title": {
+        "tr": "0.1.16: Üçüncü kat karardı",
+        "en": "0.1.16: the third floor goes dark"
+      },
+      "text": {
+        "tr": "Başhekimin katı artık çok karanlık. Yaratıklar kapının açılmasını bekler, kapı üstlerine kapanmaz. İkinci kattaki hasta uzun süre takılı kalırsa ortadan kaybolur ve başka bir yerde çıkar. Seni kimin yakaladığı ve ondan nasıl kaçacağın ekranda yazar. Görevler artık hangi odaya gideceğini kapı numarasıyla yazar. Üçüncü kattaki dosyaların hepsi artık arşiv odasında. Gidilecek yer ve uzaklığı her zorlukta yazıyor.",
+        "en": "The chief doctor’s floor is now very dark. Creatures wait for a door to open, and no door shuts on them. If the patient on the second floor is stuck for long, it disappears and turns up somewhere else. The screen tells you who caught you and how to get away from it. The goals now name the door number of the room to go to. All the files on the third floor now lie in the archive. Where to go and how far it is now shows on every difficulty."
+      },
+      "link": "https://kaanai.site/silent-project/"
+    },
     {
       "id": "sp-0115",
       "date": "2027-01-01",
