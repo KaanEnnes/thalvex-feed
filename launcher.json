@@ -1,5 +1,5 @@
 {
-  "revision": 28,
+  "revision": 29,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,20 @@
     }
   ],
   "news": [
+    {
+      "id": "sp-0117",
+      "date": "2027-01-01",
+      "game": "silent-project",
+      "title": {
+        "tr": "0.1.17: Finalde yük asansörünün önü açık",
+        "en": "0.1.17: the way out by the service lift is free"
+      },
+      "text": {
+        "tr": "Finalde yük asansörüyle zemin kata çıkanın yolunu artık yeşil dolap kesmiyor. Üçüncü kattaki terastan yukarı bakınca havada asılı duran parlak ışık artık görünmüyor.",
+        "en": "In the finale the green cabinet no longer blocks whoever takes the service lift up. The bright light that hung in the air above the third floor terrace is gone."
+      },
+      "link": "https://kaanai.site/silent-project/"
+    },
     {
       "id": "sp-0116",
       "date": "2027-01-01",
