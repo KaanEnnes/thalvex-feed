@@ -1,5 +1,5 @@
 {
-  "revision": 24,
+  "revision": 25,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,19 @@
     }
   ],
   "news": [
+    {
+      "id": "launcher-0115",
+      "date": "2026-12-31",
+      "title": {
+        "tr": "Launcher 0.1.15: Tek dosyayla kurulum",
+        "en": "Launcher 0.1.15: one file to install"
+      },
+      "text": {
+        "tr": "SILENT PROJECT artık küçük bir dosyayla kuruluyor: önce Launcher gelir, oyunun en yeni sürümünü o indirir. Masaüstündeki oyun simgesi oyunu önce günceller, sonra açar. Hesap adlarında bazı sıradan kelimeler artık yanlışlıkla reddedilmez.",
+        "en": "SILENT PROJECT now installs from one small file: the launcher comes first and fetches the newest version of the game. The game's desktop icon updates the game, then starts it. Some ordinary words are no longer refused in account names by mistake."
+      },
+      "link": "https://kaanai.site/thalvex-launcher/"
+    },
     {
       "id": "sp-0113",
       "date": "2026-12-31",
