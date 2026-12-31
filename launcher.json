@@ -1,5 +1,5 @@
 {
-  "revision": 22,
+  "revision": 23,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,20 @@
     }
   ],
   "news": [
+    {
+      "id": "sp-0112",
+      "date": "2026-12-30",
+      "game": "silent-project",
+      "title": {
+        "tr": "0.1.12: Dört zorluk, üç kayıt",
+        "en": "0.1.12: four levels, three saves"
+      },
+      "text": {
+        "tr": "Zorluk artık Kolay, Orta, Zor ve Ekstrem. Seviye yükseldikçe yaratıklar daha zeki davranır. Tek başına ve arkadaşlarınla üçer ayrı kayıt tutabilirsin; eski kaydın ilk sırada durur. Açılış sahnesinde arkadaşların artık duvardan değil, kırık pencereden giriyor. 0.1.10 ve 0.1.11 kullanan arkadaşlarınla oynamaya devam edebilirsin.",
+        "en": "The levels are now Easy, Normal, Hard and Extreme, and the creatures get cleverer with each. You can keep three saves alone and three with friends; your old save is the first one. In the opening scene your friends now come through the broken window, no longer through the wall. You can still play with friends who have 0.1.10 or 0.1.11."
+      },
+      "link": "https://kaanai.site/silent-project/"
+    },
     {
       "id": "sp-0111",
       "date": "2026-12-30",
