@@ -1,5 +1,5 @@
 {
-  "revision": 25,
+  "revision": 26,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,20 @@
     }
   ],
   "news": [
+    {
+      "id": "sp-0114",
+      "date": "2026-12-31",
+      "game": "silent-project",
+      "title": {
+        "tr": "0.1.14: Kurallar oyunun içinde",
+        "en": "0.1.14: the rules are in the game"
+      },
+      "text": {
+        "tr": "Oyuncu kurallarını artık oyunun içinden okuyabilirsin, menüden Thalvex Launcher’a da ulaşırsın. Oyunun kaç cihazda oynandığını artık cihaz türüne göre sayıyoruz; internet yokken biriken sayılar bağlantı gelince gönderilir. Bu sayılarda ad ya da hesap yok. 0.1.10 ve sonraki sürümler aynı odada oynar.",
+        "en": "You can now read the rules for players inside the game, and the menu links to Thalvex Launcher. We now count on how many devices the game is played, by kind of device; counts from games without internet are sent once you are online again. They hold no name and no account. Versions from 0.1.10 on play in the same room."
+      },
+      "link": "https://kaanai.site/silent-project/"
+    },
     {
       "id": "launcher-0115",
       "date": "2026-12-31",
