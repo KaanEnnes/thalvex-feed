@@ -1,5 +1,5 @@
 {
-  "revision": 29,
+  "revision": 30,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,20 @@
     }
   ],
   "news": [
+    {
+      "id": "sp-0118",
+      "date": "2027-01-01",
+      "game": "silent-project",
+      "title": {
+        "tr": "0.1.18: Daha zeki başhekim, iki hasta, daha kısa gece",
+        "en": "0.1.18: a sharper chief doctor, two patients, a shorter night"
+      },
+      "text": {
+        "tr": "Başhekim artık koşanı ve gürültüyü duyuyor, daha hızlı geziyor ve duvarlara takılmıyor. Bakmayınca yürüyen hasta, birden fazla oyuncu varken ya da Zor ve Ekstrem seviyede iki tane. Kör yaratık art arda en fazla iki kez vuruyor, sonra durup dinliyor. İkinci katta röntgen filmleri ışıklı kutunun önünde, ameliyat aletleri ameliyathanede. Yürüyüş hızlandı, korku olayları sıklaştı, arka plan sesi kısıldı.",
+        "en": "The chief doctor now hears running and loud noises, walks his rounds faster and no longer gets caught on walls. The patient that moves when nobody looks comes in two when several people play, and on Hard and Extreme. The blind creature strikes twice at most, then stands and listens. On the second floor the X-ray films lie in front of the light box and the tools in the operating room. Walking is faster, scares come more often, the background sound is quieter."
+      },
+      "link": "https://kaanai.site/silent-project/"
+    },
     {
       "id": "sp-0117",
       "date": "2027-01-01",
