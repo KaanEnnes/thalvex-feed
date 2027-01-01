@@ -1,5 +1,5 @@
 {
-  "revision": 30,
+  "revision": 31,
   "launcher": {
     "version": "0.1.3",
     "page": "https://kaanennes.itch.io/thalvex-launcher",
@@ -91,6 +91,20 @@
     }
   ],
   "news": [
+    {
+      "id": "sp-0119",
+      "date": "2027-01-01",
+      "game": "silent-project",
+      "title": {
+        "tr": "Android 0.1.19: Siyah ekran düzeltildi",
+        "en": "Android 0.1.19: black screen fixed"
+      },
+      "text": {
+        "tr": "Telefonda oyundan çıkıp başka bir uygulamaya geçtikten, Google ile giriş yaptıktan ya da mikrofon izni verdikten sonra oyun siyah ekranda kalabiliyordu, düzeltildi. Kamera düğmesini basılı tutunca kamera indirilmişken de şarj oluyor. Grafik seviyesi telefonda en fazla Orta oluyor ve bir kez Düşük'e dönüyor. Oyun bu yüzden açılmazsa bir sonraki açılışta Düşük seviyeyle başlıyor. Google ile giriş yaparken oyun arkada uyanık kalıyor, misafir girişi de yarım kalan bir Google girişine takılmıyor. PC sürümü aynı kaldı.",
+        "en": "On phones the game could stay black after you switched to another app, signed in with Google or allowed the microphone. That is fixed. Holding the camera button now charges the camera while it is lowered too. The graphics level on phones goes up to Medium and returns to Low once. If the game breaks off because of the level, the next start uses Low. During the Google sign-in the game stays awake in the background, and an unfinished sign-in no longer blocks guests. The PC version has not changed."
+      },
+      "link": "https://kaanai.site/silent-project/"
+    },
     {
       "id": "sp-0118",
       "date": "2027-01-01",
